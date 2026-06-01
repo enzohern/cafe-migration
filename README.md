@@ -75,5 +75,11 @@ Compétences validées
 
 ✅ Documentation technique
 
+# Sources des données
+
+Les données utilisées dans ce projet proviennent de Kaggle :
+
+🔗 **Lien du dataset :** [Dirty Cafe Sales Dataset](https://www.kaggle.com/datasets/ahmedmohamed2003/cafe-sales-dirty-data-for-cleaning-training?resource=download)
+
 # Auteur
 Enzo HERNANDEZ
